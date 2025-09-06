@@ -1,0 +1,166 @@
+{
+  "heading": "Translational and Rotational symmetry",
+  "topics": [
+    {
+        "heading": "Translational and Rotational symmetry",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Does this shape look the same when rotated by 180°?<br><img width='30%' src='./assests/images/1.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Does this shape look the same when rotated by 90°?<br><img width='30%' src='./assests/images/2.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Does this shape look the same when rotated by 60°?<br><img width='30%' src='./assests/images/3.png'>",
+    "options": [
+      {"text": "Yes"},
+      {"text": "No"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "What type of symmetry does this diagram have?<br><img width='30%' src='./assests/images/4.png'>",
+    "options": [
+      {"text": "Translational symmetry"},
+      {"text": "Rotational symmetry"},
+      {"text": "Both A and B"},
+      {"text": "None"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "What type of symmetry does this diagram have?<br><img width='30%' src='./assests/images/5.png'>",
+    "options": [
+      {"text": "Translational symmetry"},
+      {"text": "Rotational symmetry"},
+      {"text": "Both A and B"},
+      {"text": "None"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "What type of symmetry does this diagram have?<br><img width='30%' src='./assests/images/6.png'>",
+    "options": [
+      {"text": "Translational symmetry"},
+      {"text": "Rotational symmetry"},
+      {"text": "Both A and B"},
+      {"text": "None"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "What type of symmetry does this diagram have?<br><img width='30%' src='./assests/images/7.png'>",
+    "options": [
+      {"text": "Translational symmetry"},
+      {"text": "Rotational symmetry"},
+      {"text": "Both A and B"},
+      {"text": "None"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "What is the order of symmetry of this figure?<br><img width='30%' src='./assests/images/8.png'>",
+    "options": [
+      {"text": "2"},
+      {"text": "4"},
+      {"text": "6"},
+      {"text": "8"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "What is the order of symmetry of this figure?<br><img width='30%' src='./assests/images/9.png'>",
+    "options": [
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "4"},
+      {"text": "5"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "What is the order of symmetry of this figure?<br><img width='30%' src='./assests/images/10.png'>",
+    "options": [
+      {"text": "2"},
+      {"text": "3"},
+      {"text": "4"},
+      {"text": "5"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "Which letter has more rotational symmetries?",
+    "options": [
+      {"text": "P"},
+      {"text": "T"},
+      {"text": "R"},
+      {"text": "O"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "State true and false to the following statement.<br>An equilateral triangle has rotational symmetry of order 3.",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "State true and false to the following statement.<br>Translation changes the size, shape and direction.",
+    "options": [
+      {"text": "True"},
+      {"text": "False"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Which shape looks the same when rotated by 180°?",
+    "options": [
+      {"text": "Square"},
+      {"text": "Rectangle"},
+      {"text": "Circle"},
+      {"text": "All of the above"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": "In translation symmetry, the object moves:",
+    "options": [
+      {"text": "Up, down, left, or right without turning"},
+      {"text": "In a circle"},
+      {"text": "By flipping over"},
+      {"text": "By shrinking in size"}
+    ],
+    "answer": 0
+  }
+]
+
+      }
+  ]
+}
